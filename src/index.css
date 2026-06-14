@@ -1,0 +1,130 @@
+@import 'tailwindcss';
+
+/* ─── UyquLab brand tokens (navy + royal blue · see Project.md §3) ───
+   Declared here so utilities are generated automatically:
+   --color-blue → bg-blue / text-blue / border-blue, etc. */
+@theme {
+  --font-sans: 'Hanken Grotesk', system-ui, Arial, sans-serif;
+  --font-display: 'Bricolage Grotesque', 'Hanken Grotesk', sans-serif;
+
+  --color-navy: #11193d; /* deepest brand / footer */
+  --color-navy-2: #16224f; /* hero */
+  --color-blue: #2b52d6; /* primary action, links, active tab */
+  --color-blue-dark: #2342b0; /* hover */
+  --color-sky: #5cc6f2; /* fresh accent (dawn / clarity) */
+  --color-ink: #1b2440; /* headings */
+  --color-body: #3d4658; /* body text */
+  --color-muted: #6b7488; /* secondary text */
+  --color-bg: #f4f7fc; /* light section surface */
+  --color-line: #e4e9f3; /* borders */
+
+  --shadow-soft: 0 1px 2px rgba(17, 25, 61, 0.04), 0 10px 30px -16px rgba(17, 25, 61, 0.18);
+  --shadow-lift: 0 2px 4px rgba(17, 25, 61, 0.05), 0 24px 48px -20px rgba(27, 51, 122, 0.28);
+  --shadow-glow: 0 18px 40px -16px rgba(43, 82, 214, 0.5);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    @apply bg-white font-sans text-body;
+    line-height: 1.65;
+    font-feature-settings: 'ss01', 'cv01';
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-display font-bold tracking-tight text-ink;
+    line-height: 1.1;
+  }
+
+  ::selection {
+    background: var(--color-blue);
+    color: #fff;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-blue);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+}
+
+/* ─── Scroll-reveal (one-shot IntersectionObserver toggles .is-visible) ─── */
+.reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  transition:
+    opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+  transition-delay: var(--reveal-delay, 0ms);
+  will-change: opacity, transform;
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* ─── Hero load animation (above the fold, fires immediately) ─── */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(22px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.fade-up {
+  opacity: 0;
+  animation: fadeUp 0.8s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  animation-delay: var(--fu-delay, 0ms);
+}
+
+/* ─── Atmosphere ─── */
+@keyframes twinkle {
+  0%,
+  100% {
+    opacity: 0.25;
+  }
+  50% {
+    opacity: 0.9;
+  }
+}
+@keyframes drift {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -22px, 0);
+  }
+}
+.grain {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.45'/%3E%3C/svg%3E");
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
+  .fade-up {
+    opacity: 1;
+    animation: none;
+  }
+}
