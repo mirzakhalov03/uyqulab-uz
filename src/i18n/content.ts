@@ -108,7 +108,7 @@ const uz: Dict = {
     titlePost: 'aniqlang',
     sub: 'UyquLab — zamonaviy qurilma yordamida uyda uxlagan holda uyqu diagnostikasi. Klinikaga kelmasdan tashxis qo‘ying.',
     ctaPrimary: '2 daqiqalik bepul test',
-    ctaSecondary: 'Yozilish',
+    ctaSecondary: 'CPAP haqida bilish',
     stats: [
       { value: '~3 soat', label: 'HSAT natijasi tayyor' },
       { value: 'AASM 2023', label: 'xalqaro standart' },
@@ -183,7 +183,7 @@ const uz: Dict = {
       ['Uy HSAT (WatchPAT)', '1 950 000'],
       ['HSAT — klinikada', '2 450 000'],
       ['CPAP ijara — SINOV (3 kun)', '340 000 dan'],
-      ['CPAP ijara — STANDART (1 oy)', '1 440 000 dan'],
+      ['CPAP ijara — STASIONAR (1 oy)', '1 440 000 dan'],
       ['CPAP ijara — DAVOLANISH 12 (rent-to-own)', '12 970 000 dan'],
       ['Auto-titratsiya (uyda)', '600 000 (ijarada bepul)'],
     ],
@@ -206,24 +206,32 @@ const uz: Dict = {
   faq: {
     items: [
       {
-        q: 'HSAT nima?',
-        a: 'Uy sharoitida o‘tkaziladigan uyqu testi. Qurilmani uyga olib ketasiz, ertasiga natija ~3 soatda tayyor.',
+        q: 'Test og’riqlimi?',
+        a: 'Yo’q. Faqat bilak va burmaga kiyiladi. Igna yo’q.',
       },
       {
-        q: 'CPAP ni sotib olishim shartmi?',
-        a: 'Yo‘q. Avval ijaraga olib sinab ko‘rasiz. 12 oylik tarifda apparat sizniki bo‘ladi.',
+        q: 'Klinikaga kelish kerakmi?',
+        a: 'Yo’q. Qurilmani uyingizga yetkazamiz — o‘z to‘shagingizda uxlaysiz.',
       },
       {
-        q: 'Natija qachon tayyor bo‘ladi?',
-        a: 'HSAT — taxminan 3 soat. To‘liq tibbiy xulosa somnolog tomonidan beriladi.',
+        q: 'Natija kim ko‘radi?',
+        a: 'Siz va shifokoringiz. Xulosa AASM standartida tayyorlanadi.',
+      },
+      {
+        q: 'CPAP — bu umrlikmi?',
+        a: 'Ko‘p hollarda davolanish davom ettiriladi. Avval ijara bilan sinab ko‘rasiz.',
+      },
+      {
+        q: 'Qurilmani sotib olishim shart?',
+        a: 'Yo’q. 12 oylik ijara oxirida qurilma sizniki bo‘ladi.',
+      },
+      {
+        q: 'Garov kerakmi?',
+        a: 'Standart tariflarda — ha (CPAP 2 mln, BiPAP 5 mln so’m). 12 oylik tarifda garov yo’q.',
       },
       {
         q: 'Qaysi hududlarda xizmat bor?',
-        a: 'Toshkent, Andijon va Farg‘ona — mintaqaviy hublar orqali yetkazib beramiz.',
-      },
-      {
-        q: 'Bu tibbiy tashxismi?',
-        a: 'UyquLab — qurilma va skrining xizmati. Tibbiy tashxis va davolash Sokin Uyqu klinikasi (somnolog) orqali rasmiylashtiriladi.',
+        a: 'Toshkent, Andijon va Farg‘ona vodiysi.',
       },
     ],
   },
@@ -293,12 +301,12 @@ const uz: Dict = {
     pagesHeading: 'Sahifalar',
     pages: ['Xizmatlar', 'Narxlar', 'Shifokorlar uchun', 'Blog', 'Savol-javob'],
     copyright:
-      '© 2026 UyquLab · Sokin Uyqu ekotizimi · Tibbiy tashxis va davolash — Sokin Uyqu klinikasi orqali.',
+      '© 2026 UyquLab — Uy uyqu testi · HSAT · CPAP · Barcha huquqlar himoyalangan. Sokin Uyqu ekotizimining qismi. Tibbiy tashxis va davolash — Sokin Uyqu klinikasi orqali.',
   },
   notFound: { text: 'Sahifa topilmadi.', home: 'Bosh sahifaga qaytish' },
   common: {
     branches: ['Toshkent', 'Andijon', 'Farg‘ona'],
-    hours: 'Du–Sh, 09:00–18:00',
+    hours: 'Du–Sh, 09:00–19:00',
   },
 }
 
@@ -321,11 +329,11 @@ const ru: Dict = {
     titlePost: '',
     sub: 'UyquLab — диагностика сна в домашних условиях с помощью современного прибора. Пройдите обследование, не приезжая в клинику.',
     ctaPrimary: 'Бесплатный тест за 2 минуты',
-    ctaSecondary: 'Записаться',
+    ctaSecondary: 'Узнать о СИПАП',
     stats: [
       { value: '~3 часа', label: 'результат HSAT готов' },
       { value: 'AASM 2023', label: 'международный стандарт' },
-      { value: 'от 340 000', label: 'сум · ПРОБА 3 дня' },
+      { value: '1500+', label: 'тестов (Ташкент, Андижан, Фергана)' },
     ],
   },
   services: {
@@ -353,9 +361,9 @@ const ru: Dict = {
       price: 'Комплект аксессуаров входит в аренду',
     },
     auto: {
-      title: 'Автотитрация (на дому)',
-      desc: 'Аппарат APAP в течение 7 дней автоматически подбирает оптимальное давление СИПАП — дома, с комфортом.',
-      price: '600 000 сум · при аренде СИПАП — БЕСПЛАТНО',
+      title: 'Результаты объясняются',
+      desc: 'Заключение сомнолога готовится по стандарту AASM и передаётся вашему врачу — с подробными разъяснениями.',
+      price: 'Включено в стоимость HSAT',
     },
   },
   how: {
@@ -396,7 +404,7 @@ const ru: Dict = {
       ['Домашний HSAT (WatchPAT)', '1 950 000'],
       ['HSAT — в клинике', '2 450 000'],
       ['Аренда СИПАП — ПРОБА (3 дня)', 'от 340 000'],
-      ['Аренда СИПАП — СТАНДАРТ (1 мес.)', 'от 1 440 000'],
+      ['Аренда СИПАП — СТАЦИОНАР (1 мес.)', 'от 1 440 000'],
       ['Аренда СИПАП — ЛЕЧЕНИЕ 12 (с правом выкупа)', 'от 12 970 000'],
       ['Автотитрация (на дому)', '600 000 (при аренде бесплатно)'],
     ],
@@ -419,24 +427,32 @@ const ru: Dict = {
   faq: {
     items: [
       {
-        q: 'Что такое HSAT?',
-        a: 'Это исследование сна, которое проводится в домашних условиях. Вы забираете прибор домой, а на следующий день результат готов за ~3 часа.',
+        q: 'Больно ли проходить тест?',
+        a: 'Нет. Прибор крепится на запястье и палец. Никаких игл.',
       },
       {
-        q: 'Обязательно ли покупать СИПАП?',
-        a: 'Нет. Сначала вы берёте его в аренду и пробуете. По тарифу на 12 месяцев аппарат становится вашим.',
+        q: 'Нужно ли приезжать в клинику?',
+        a: 'Нет. Мы доставляем прибор домой — вы спите в своей постели.',
       },
       {
-        q: 'Когда будет готов результат?',
-        a: 'HSAT — примерно 3 часа. Полное медицинское заключение выдаёт сомнолог.',
+        q: 'Кто видит результаты?',
+        a: 'Вы и ваш врач. Заключение готовится по стандарту AASM.',
+      },
+      {
+        q: 'СИПАП — это навсегда?',
+        a: 'Во многих случаях лечение продолжается долгосрочно. Начните с аренды и попробуйте.',
+      },
+      {
+        q: 'Обязательно ли покупать аппарат?',
+        a: 'Нет. По тарифу на 12 месяцев аппарат становится вашим.',
+      },
+      {
+        q: 'Нужен ли залог?',
+        a: 'При стандартных тарифах — да (СИПАП 2 млн, БиПАП 5 млн сум). При тарифе на 12 месяцев залог не нужен.',
       },
       {
         q: 'В каких регионах доступна услуга?',
-        a: 'Ташкент, Андижан и Фергана — доставляем через региональные хабы.',
-      },
-      {
-        q: 'Это медицинский диагноз?',
-        a: 'UyquLab — это сервис прибора и скрининга. Медицинский диагноз и лечение оформляются через клинику Sokin Uyqu (сомнолог).',
+        a: 'Ташкент, Андижан и Ферганская долина.',
       },
     ],
   },
@@ -506,12 +522,12 @@ const ru: Dict = {
     pagesHeading: 'Страницы',
     pages: ['Услуги', 'Цены', 'Врачам', 'Блог', 'Вопросы и ответы'],
     copyright:
-      '© 2026 UyquLab · экосистема Sokin Uyqu · Медицинская диагностика и лечение — через клинику Sokin Uyqu.',
+      '© 2026 UyquLab — Домашнее исследование сна · HSAT · СИПАП · Все права защищены. Экосистема Sokin Uyqu. Медицинская диагностика и лечение — через клинику Sokin Uyqu.',
   },
   notFound: { text: 'Страница не найдена.', home: 'Вернуться на главную' },
   common: {
     branches: ['Ташкент', 'Андижан', 'Фергана'],
-    hours: 'Пн–Сб, 09:00–18:00',
+    hours: 'Пн–Сб, 09:00–19:00',
   },
 }
 

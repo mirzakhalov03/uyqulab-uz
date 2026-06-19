@@ -8,7 +8,7 @@ export const site = {
   domain: 'uyqulab.uz',
   telegram: 'https://t.me/uyqulab',
   telegramBot: 'https://t.me/uyqulab_bot',
-  phone: '+998 __ ___ __ __', // TODO: fill at launch
+  phone: '+998 (77) 103 38 83',
 } as const
 
 // key → label in content.nav; `to` is the route.
