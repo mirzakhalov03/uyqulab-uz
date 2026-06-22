@@ -53,7 +53,7 @@ export function Header() {
     <header
       className={`sticky top-0 z-50 transition-all duration-300 ${
         scrolled
-          ? 'border-b border-line bg-white/85 shadow-[0_4px_24px_-16px_rgba(17,25,61,0.4)] backdrop-blur-lg'
+          ? 'border-b border-line bg-white/85 shadow-[0_4px_24px_-16px_rgba(0,76,107,0.4)] backdrop-blur-lg'
           : 'border-b border-transparent bg-white/60 backdrop-blur-md'
       }`}
     >

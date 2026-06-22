@@ -45,6 +45,15 @@ export function Contact() {
                     {site.domain}
                   </a>
                 </li>
+                <li>
+                  {c.partnersLabel}:{' '}
+                  <a
+                    className="text-blue"
+                    href={`mailto:${site.partnersEmail}`}
+                  >
+                    {site.partnersEmail}
+                  </a>
+                </li>
               </ul>
             </Card>
 

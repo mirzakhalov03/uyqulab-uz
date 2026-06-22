@@ -12,11 +12,11 @@ export function PageHero({
   children?: ReactNode
 }) {
   return (
-    <section className="relative isolate overflow-hidden bg-gradient-to-b from-navy-2 to-navy pb-20 pt-20">
+    <section className="relative isolate overflow-hidden bg-gradient-to-br from-blue to-blue-dark pb-20 pt-20">
       <div
         className="pointer-events-none absolute -right-16 -top-10 size-72 rounded-full opacity-50 blur-3xl"
         style={{
-          background: 'radial-gradient(circle, rgba(92,198,242,0.4), transparent 60%)',
+          background: 'radial-gradient(circle, rgba(255,255,255,0.25), transparent 60%)',
         }}
       />
       <div className="grain pointer-events-none absolute inset-0 opacity-[0.06]" />

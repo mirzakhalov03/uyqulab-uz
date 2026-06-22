@@ -11,7 +11,7 @@ export function Footer() {
       <div
         className="pointer-events-none absolute -left-24 top-0 size-80 rounded-full opacity-40 blur-3xl"
         style={{
-          background: 'radial-gradient(circle, rgba(43,82,214,0.5), transparent 60%)',
+          background: 'radial-gradient(circle, rgba(0,159,218,0.5), transparent 60%)',
         }}
       />
       <Container className="relative">
@@ -47,6 +47,14 @@ export function Footer() {
                   href={`https://${site.domain}`}
                 >
                   {site.domain}
+                </a>
+              </li>
+              <li>
+                <a
+                  className="transition-colors hover:text-sky"
+                  href={`mailto:${site.partnersEmail}`}
+                >
+                  {site.partnersEmail}
                 </a>
               </li>
             </ul>

@@ -3,17 +3,17 @@ import { Button } from '@/components/ui/Button'
 import { site } from '@/config/site'
 import { useContent } from '@/i18n'
 
-/** Navy "night" hero (≥ 60vh): aurora glow, starfield, grain, wave to dawn. */
+/** Cyan brand hero (≥ 60vh): soft light glows, starfield, grain, wave to dawn. */
 export function Hero() {
   const t = useContent()
   return (
-    <section className="relative isolate flex min-h-[64vh] items-center overflow-hidden bg-gradient-to-b from-navy-2 to-navy pb-28 pt-20">
-      {/* aurora glows */}
+    <section className="relative isolate flex min-h-[64vh] items-center overflow-hidden bg-gradient-to-br from-blue to-blue-dark pb-28 pt-20">
+      {/* soft light glows */}
       <div
         className="pointer-events-none absolute -left-24 -top-24 size-[460px] rounded-full opacity-60 blur-3xl"
         style={{
           background:
-            'radial-gradient(circle, rgba(43,82,214,0.55), transparent 60%)',
+            'radial-gradient(circle, rgba(255,255,255,0.28), transparent 60%)',
           animation: 'drift 12s ease-in-out infinite',
         }}
       />
@@ -21,13 +21,13 @@ export function Hero() {
         className="pointer-events-none absolute -right-20 top-10 size-[380px] rounded-full opacity-50 blur-3xl"
         style={{
           background:
-            'radial-gradient(circle, rgba(92,198,242,0.4), transparent 60%)',
+            'radial-gradient(circle, rgba(173,232,250,0.45), transparent 60%)',
           animation: 'drift 15s ease-in-out infinite reverse',
         }}
       />
-      {/* starfield */}
+      {/* faint sparkle texture */}
       <div
-        className="pointer-events-none absolute inset-0 opacity-70"
+        className="pointer-events-none absolute inset-0 opacity-25"
         style={{
           backgroundImage:
             'radial-gradient(1.5px 1.5px at 12% 22%, #fff, transparent), radial-gradient(1.5px 1.5px at 78% 16%, #cfe3ff, transparent), radial-gradient(1px 1px at 42% 40%, #fff, transparent), radial-gradient(1.5px 1.5px at 88% 52%, #fff, transparent), radial-gradient(1px 1px at 30% 70%, #cfe3ff, transparent), radial-gradient(1px 1px at 62% 28%, #fff, transparent)',
@@ -49,7 +49,7 @@ export function Hero() {
           style={{ '--fu-delay': '90ms' } as React.CSSProperties}
         >
           {t.hero.titlePre}{' '}
-          <span className="bg-gradient-to-r from-sky to-[#9fd8ff] bg-clip-text text-transparent">
+          <span className="bg-gradient-to-r from-white to-[#cdeffb] bg-clip-text text-transparent">
             {t.hero.titleAccent}
           </span>
           {t.hero.titlePost ? ` ${t.hero.titlePost}` : ''}

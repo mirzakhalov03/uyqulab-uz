@@ -1,6 +1,7 @@
 import { useMemo } from 'react'
 import { Container } from '@/components/ui/Container'
 import { Hero } from '@/components/home/Hero'
+import { TrustStrip } from '@/components/home/TrustStrip'
 import { SectionNav } from '@/components/home/SectionNav'
 import { Section } from '@/components/home/Section'
 import { CtaBand } from '@/components/home/CtaBand'
@@ -15,6 +16,8 @@ export function Home() {
   return (
     <>
       <Hero />
+
+      <TrustStrip />
 
       <div className="bg-bg pb-20">
         <Container>

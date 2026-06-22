@@ -6,6 +6,8 @@ export interface Dict {
   nav: { about: string; blog: string; contact: string }
   header: { cta: string }
   sidebar: { heading: string }
+  /** Trust badges strip under the hero (FDA / AASM / volume / ecosystem). */
+  trust: string[]
   sections: Record<SectionId, { label: string; title: string }>
   hero: {
     pill: string
@@ -19,6 +21,8 @@ export interface Dict {
   }
   services: {
     intro: string
+    whoTitle: string
+    who: string[]
     hsat: { title: string; desc: string; list: string[]; price: string }
     cpap: {
       badge: string
@@ -73,6 +77,7 @@ export interface Dict {
     botLabel: string
     telLabel: string
     siteLabel: string
+    partnersLabel: string
     branchesCard: string
     note: string
     cta: string
@@ -93,6 +98,12 @@ const uz: Dict = {
   nav: { about: 'Biz haqimizda', blog: 'Blog', contact: 'Bog‘lanish' },
   header: { cta: 'Bepul test' },
   sidebar: { heading: 'Bo‘limlar' },
+  trust: [
+    '1500+ test',
+    'WatchPAT — FDA tasdiqlangan',
+    'AASM standarti',
+    'Sokin Uyqu ekotizimi',
+  ],
   sections: {
     xizmatlar: { label: 'Xizmatlar', title: 'Xizmatlarimiz' },
     'qanday-ishlaydi': { label: 'Qanday ishlaydi', title: 'Qanday ishlaydi' },
@@ -118,6 +129,14 @@ const uz: Dict = {
   services: {
     intro:
       'Uy uyqu testi va CPAP/BiPAP qurilma ijarasi — bir joyda, kasalxonaga bog‘lanmasdan.',
+    whoTitle: 'Kim uchun?',
+    who: [
+      'Xurrak qattiq va doimiy',
+      'Tunda nafas to‘xtaydi',
+      'Ertalab bosh og‘rig‘i, charchoq',
+      'Kun davomida uyqu bosadi',
+      'Bosim / qand nazoratdan chiqqan',
+    ],
     hsat: {
       title: 'Uy uyqu testi (HSAT)',
       desc: 'Kichik qurilmani (WatchPAT) sizga yetkazamiz. O‘z to‘shagingizda uxlaysiz — qurilma nafas, kislorod, puls va xurrakni qayd etadi.',
@@ -290,6 +309,7 @@ const uz: Dict = {
     botLabel: 'Bot',
     telLabel: 'Tel',
     siteLabel: 'Sayt',
+    partnersLabel: 'Hamkorlik',
     branchesCard: 'Filiallar va ish vaqti',
     note: 'Aniq manzillar ishga tushirishda to‘ldiriladi.',
     cta: 'Bepul test orqali yozilish',
@@ -314,6 +334,12 @@ const ru: Dict = {
   nav: { about: 'О компании', blog: 'Блог', contact: 'Контакты' },
   header: { cta: 'Бесплатный тест' },
   sidebar: { heading: 'Разделы' },
+  trust: [
+    '1500+ тестов',
+    'WatchPAT — одобрено FDA',
+    'Стандарт AASM',
+    'Экосистема Sokin Uyqu',
+  ],
   sections: {
     xizmatlar: { label: 'Услуги', title: 'Наши услуги' },
     'qanday-ishlaydi': { label: 'Как это работает', title: 'Как это работает' },
@@ -339,6 +365,14 @@ const ru: Dict = {
   services: {
     intro:
       'Домашнее исследование сна и аренда аппаратов СИПАП/БиПАП — в одном месте, без госпитализации.',
+    whoTitle: 'Кому подходит?',
+    who: [
+      'Сильный и постоянный храп',
+      'Остановки дыхания во сне',
+      'Утренние головные боли, усталость',
+      'Дневная сонливость',
+      'Давление / сахар вне контроля',
+    ],
     hsat: {
       title: 'Домашнее исследование сна (HSAT)',
       desc: 'Мы доставим вам компактный прибор (WatchPAT). Вы спите в своей постели — прибор регистрирует дыхание, уровень кислорода, пульс и храп.',
@@ -511,6 +545,7 @@ const ru: Dict = {
     botLabel: 'Бот',
     telLabel: 'Тел.',
     siteLabel: 'Сайт',
+    partnersLabel: 'Партнёрство',
     branchesCard: 'Филиалы и часы работы',
     note: 'Точные адреса будут добавлены при запуске.',
     cta: 'Записаться через бесплатный тест',

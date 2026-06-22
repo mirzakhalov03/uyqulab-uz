@@ -68,6 +68,19 @@ export function Services() {
           </p>
         </div>
       </Card>
+
+      {/* Kim uchun? — symptom checklist (who should test) */}
+      <div className="mt-8 rounded-3xl border border-line bg-white p-7 shadow-[var(--shadow-soft)]">
+        <h3 className="font-display text-xl text-ink">{s.whoTitle}</h3>
+        <ul className="mt-4 grid gap-x-8 gap-y-2.5 text-[15px] text-body sm:grid-cols-2">
+          {s.who.map((it) => (
+            <li key={it} className="flex items-start gap-2.5">
+              <span className="mt-2 size-2 flex-none rounded-full bg-blue" />
+              {it}
+            </li>
+          ))}
+        </ul>
+      </div>
     </>
   )
 }

@@ -10,19 +10,19 @@ export function CtaBand() {
   return (
     <Container className="py-16">
       <Reveal>
-        <div className="relative isolate overflow-hidden rounded-[32px] bg-gradient-to-br from-navy-2 to-navy px-8 py-14 text-center md:px-16">
+        <div className="relative isolate overflow-hidden rounded-[32px] bg-gradient-to-br from-blue-dark to-navy px-8 py-14 text-center md:px-16">
           <div
             className="pointer-events-none absolute -right-16 -top-16 size-72 rounded-full opacity-50 blur-3xl"
             style={{
               background:
-                'radial-gradient(circle, rgba(92,198,242,0.45), transparent 60%)',
+                'radial-gradient(circle, rgba(255,255,255,0.25), transparent 60%)',
             }}
           />
           <div
             className="pointer-events-none absolute -bottom-20 -left-10 size-72 rounded-full opacity-50 blur-3xl"
             style={{
               background:
-                'radial-gradient(circle, rgba(43,82,214,0.5), transparent 60%)',
+                'radial-gradient(circle, rgba(92,198,242,0.5), transparent 60%)',
             }}
           />
           <div className="grain pointer-events-none absolute inset-0 opacity-[0.06]" />

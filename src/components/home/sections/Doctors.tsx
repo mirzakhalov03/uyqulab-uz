@@ -1,4 +1,5 @@
 import { Button } from '@/components/ui/Button'
+import { site } from '@/config/site'
 import { useContent } from '@/i18n'
 
 export function Doctors() {
@@ -20,10 +21,16 @@ export function Doctors() {
         ))}
       </ul>
 
-      <div className="mt-6">
+      <div className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-3">
         <Button to="/boglanish" arrow>
           {d.cta}
         </Button>
+        <a
+          href={`mailto:${site.partnersEmail}`}
+          className="font-medium text-blue transition-colors hover:text-blue-dark"
+        >
+          {site.partnersEmail}
+        </a>
       </div>
     </div>
   )

@@ -1,26 +1,27 @@
 @import 'tailwindcss';
 
-/* ─── UyquLab brand tokens (navy + royal blue · see Project.md §3) ───
+/* ─── UyquLab brand tokens (cyan · matches UyquLab_sayt_homaki.html) ───
    Declared here so utilities are generated automatically:
-   --color-blue → bg-blue / text-blue / border-blue, etc. */
+   --color-blue → bg-blue / text-blue / border-blue, etc.
+   Base brand = cyan #009FDA; deeper cyan-dark for hover/emphasis. */
 @theme {
-  --font-sans: 'Hanken Grotesk', system-ui, Arial, sans-serif;
-  --font-display: 'Bricolage Grotesque', 'Hanken Grotesk', sans-serif;
+  --font-sans: 'Ubuntu', 'Liberation Sans', system-ui, Arial, sans-serif;
+  --font-display: 'Ubuntu', 'Liberation Sans', system-ui, Arial, sans-serif;
 
-  --color-navy: #11193d; /* deepest brand / footer */
-  --color-navy-2: #16224f; /* hero */
-  --color-blue: #2b52d6; /* primary action, links, active tab */
-  --color-blue-dark: #2342b0; /* hover */
+  --color-navy: #0a3b50; /* deepest brand / footer (deep teal) */
+  --color-navy-2: #0e587a; /* hero gradient depth */
+  --color-blue: #009fda; /* primary action, links, active tab (brand cyan) */
+  --color-blue-dark: #0089bd; /* hover / emphasis */
   --color-sky: #5cc6f2; /* fresh accent (dawn / clarity) */
-  --color-ink: #1b2440; /* headings */
-  --color-body: #3d4658; /* body text */
-  --color-muted: #6b7488; /* secondary text */
-  --color-bg: #f4f7fc; /* light section surface */
-  --color-line: #e4e9f3; /* borders */
+  --color-ink: #15333d; /* headings (deep teal-gray) */
+  --color-body: #3b3a39; /* body text */
+  --color-muted: #8a8a89; /* secondary text */
+  --color-bg: #eaf6fc; /* light section surface */
+  --color-line: #dbeefb; /* borders */
 
-  --shadow-soft: 0 1px 2px rgba(17, 25, 61, 0.04), 0 10px 30px -16px rgba(17, 25, 61, 0.18);
-  --shadow-lift: 0 2px 4px rgba(17, 25, 61, 0.05), 0 24px 48px -20px rgba(27, 51, 122, 0.28);
-  --shadow-glow: 0 18px 40px -16px rgba(43, 82, 214, 0.5);
+  --shadow-soft: 0 1px 2px rgba(0, 76, 107, 0.05), 0 10px 30px -16px rgba(0, 76, 107, 0.2);
+  --shadow-lift: 0 2px 4px rgba(0, 76, 107, 0.06), 0 24px 48px -20px rgba(0, 76, 107, 0.3);
+  --shadow-glow: 0 18px 40px -16px rgba(0, 159, 218, 0.5);
 }
 
 @layer base {

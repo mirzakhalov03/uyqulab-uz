@@ -9,6 +9,7 @@ export const site = {
   telegram: 'https://t.me/uyqulab',
   telegramBot: 'https://t.me/uyqulab_bot',
   phone: '+998 (77) 103 38 83',
+  partnersEmail: 'partners@uyqulab.uz',
 } as const
 
 // key → label in content.nav; `to` is the route.
